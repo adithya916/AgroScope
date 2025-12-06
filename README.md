@@ -1,73 +1,58 @@
-# Welcome to your Lovable project
+# AgroScope 🌱
 
-## Project info
+**Turn Crop Waste into Revenue**
 
-**URL**: https://lovable.dev/projects/5011c8ce-c850-4c11-b7ad-bb2026b7d818
+AgroScope is an AI-powered platform designed to bridge the gap between farmers and industrial buyers. It helps farmers valuate their agricultural waste instantly and connects them with verified buyers who can repurpose that waste into energy, materials, or other products.
 
-## How can I edit this code?
+![Project Status](https://img.shields.io/badge/status-prototype-orange)
+![License](https://img.shields.io/badge/license-MIT-blue)
 
-There are several ways of editing your application.
+## 🚀 Key Features
 
-**Use Lovable**
+*   **Smart Waste Valuation**: Uses AI to estimate the market value of crop residue based on type, quantity, and current market trends.
+*   **Buyer Matchmaking**: Connects farmers with local industries looking for biomass.
+*   **Interactive Dashboard**: A clean, React-based UI for managing listings and viewing analytics.
+*   **Sustainability Tracking**: Monitor the environmental impact of repurposed waste.
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/5011c8ce-c850-4c11-b7ad-bb2026b7d818) and start prompting.
+## 🛠️ Tech Stack
 
-Changes made via Lovable will be committed automatically to this repo.
+*   **Frontend**: React (Vite), TypeScript, Tailwind CSS, shadcn/ui
+*   **AI/ML**: Python (Scikit-learn) for crop classification and price estimation models.
+*   **Data**: Custom datasets for crop yields and industrial demand patterns.
 
-**Use your preferred IDE**
+## ⚠️ Note on Data & Models
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+To protect proprietary data and ensure user privacy, the **raw datasets** (`farmers_dataset.csv`, `companies_dataset.csv`) and **pre-trained model files** (`.pkl`) have been excluded from this repository.
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+However, the codebase includes all the necessary logic to train your own models or integrate with your own data sources.
 
-Follow these steps:
+## 💻 Getting Started
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+### Prerequisites
+*   Node.js 18+
+*   Python 3.8+ (for ML components)
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+### Installation
 
-# Step 3: Install the necessary dependencies.
-npm i
+1.  **Clone the repo**
+    ```bash
+    git clone https://github.com/adithya916/agroscope.git
+    cd agroscope
+    ```
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
+2.  **Install dependencies**
+    ```bash
+    npm install
+    ```
 
-**Edit a file directly in GitHub**
+3.  **Run the development server**
+    ```bash
+    npm run dev
+    ```
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+## 🤝 Contributing
 
-**Use GitHub Codespaces**
+This is a prototype built to demonstrate the potential of circular economy in agriculture. If you're interested in the data methodology or want to collaborate, feel free to reach out!
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/5011c8ce-c850-4c11-b7ad-bb2026b7d818) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+---
+*Built with ❤️ for a greener future.*
